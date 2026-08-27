@@ -1,0 +1,26 @@
+============================================================
+FITTRACK CLINIC — PATIENT REPORT
+============================================================
+Patient: Allison Reynolds
+ID: P009
+Age: 39
+Conditions: migraines
+------------------------------------------------------------
+
+SESSION: session_001  |  Date: 2024-03-10
+  Playlist:
+    1. "Scenario" by A Tribe Called Quest (93 bpm, hip-hop)
+  Genres this session: hip-hop
+  Average heart rate: 88.0 bpm
+  Abnormal readings: none
+
+------------------------------------------------------------
+SUMMARY
+------------------------------------------------------------
+Overall average heart rate: 88.0 bpm
+Most frequent genre: hip-hop
+Worst session (most abnormal readings): session_001
+
+Heart rate trend (oldest to newest):
+  2024-03-10: 88.0 bpm
+============================================================

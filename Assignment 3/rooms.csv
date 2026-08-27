@@ -1,0 +1,39 @@
+room_number,building,capacity,features
+3M 3250,3M Centre,168,dual_projector|document_camera|solstice|hdmi|microphone|classroom_computer|presenter_camera|continuous_tables
+AHB 1B02,Arts & Humanities Building,78,single_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|continuous_tables
+AHB 1B04,Arts & Humanities Building,78,single_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|continuous_tables
+AHB 1B06,Arts & Humanities Building,72,single_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|continuous_tables
+AHB 1B08,Arts & Humanities Building,70,single_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|continuous_tables
+AHB 1R40,Arts & Humanities Building,472,dual_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|theatre_tab_arm
+AHB 2B02,Arts & Humanities Building,75,single_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|continuous_tables
+AHB 2B04,Arts & Humanities Building,75,single_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|continuous_tables
+FNB 1200,FIMS & Nursing Building,80,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+FNB 1220,FIMS & Nursing Building,80,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+FNB 1240,FIMS & Nursing Building,120,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+FNB 1250,FIMS & Nursing Building,120,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+FNB 1270,FIMS & Nursing Building,80,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+FNB 2210,FIMS & Nursing Building,42,wals|fixed_tables|whiteboard_projected_display_areas|document_camera|classroom_computer|solstice|hdmi|vga|microphone|training_required
+FNB 2220,FIMS & Nursing Building,58,wals|moveable_tables|dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone
+FNB 2230,FIMS & Nursing Building,58,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+FNB 2240,FIMS & Nursing Building,80,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+FNB 3210,FIMS & Nursing Building,120,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+FNB 3220,FIMS & Nursing Building,80,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+HSB 9,Arthur & Sonia Labatt Health Sciences Building,50,dual_projector|presenter_camera|classroom_computer|solstice|hdmi|microphone|moveable_tables
+HSB 11,Arthur & Sonia Labatt Health Sciences Building,50,dual_projector|presenter_camera|classroom_computer|solstice|hdmi|microphone|continuous_tables
+HSB 35,Arthur & Sonia Labatt Health Sciences Building,142,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|continuous_tables
+HSB 40,Arthur & Sonia Labatt Health Sciences Building,500,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|theatre_tab_arm
+HSB 236,Arthur & Sonia Labatt Health Sciences Building,150,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|continuous_tables
+HSB 240,Arthur & Sonia Labatt Health Sciences Building,150,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|continuous_tables
+MC 17,Middlesex College,48,single_projector|presenter_camera|classroom_computer|solstice|hdmi|microphone|theatre_tab_arm
+MC 105B,Middlesex College,144,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|theatre_tab_arm
+MC 110,Middlesex College,380,dual_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|theatre_tab_arm
+NSC 1,Natural Sciences Centre,384,single_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|fixed_tables
+NSC 7,Natural Sciences Centre,158,single_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|continuous_tables
+NSC 145,Natural Sciences Centre,690,dual_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|theatre_tab_arm
+NCB 101,North Campus Building,789,dual_projector|document_camera|classroom_computer|solstice|hdmi|vga|microphone|theatre_tab_arm
+NCB 113,North Campus Building,201,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|theatre_tab_arm
+NCB 114,North Campus Building,122,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|continuous_tables
+NCB 117,North Campus Building,122,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|continuous_tables
+TC 141,Talbot College,238,dual_projector|document_camera|classroom_computer|solstice|hdmi|microphone|theatre_tab_arm
+WSC 240,Western Science Centre,78,single_projector|document_camera|classroom_computer|solstice|hdmi|microphone|continuous_tables
+WSC 55,Western Science Centre,241,dual_projector|document_camera|presenter_camera|classroom_computer|solstice|hdmi|microphone|continuous_tables

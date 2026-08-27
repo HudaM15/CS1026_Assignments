@@ -1,0 +1,29 @@
+============================================================
+FITTRACK CLINIC — PATIENT REPORT
+============================================================
+Patient: Kevin McCallister
+ID: P001
+Age: 29
+Conditions: asthma
+------------------------------------------------------------
+
+SESSION: session_001  |  Date: 2024-03-10
+	Playlist:
+		1. "Eye of the Tiger" by Survivor (109 bpm, rock)
+		2. "Mr. Brightside" by The Killers (148 bpm, rock)
+		3. "Seven Nation Army" by The White Stripes (124 bpm, rock)
+		4. "Don't Stop the Music" by Rihanna (171 bpm, pop)
+	Genres this session: pop, rock
+	Average heart rate: 90.8 bpm
+	Abnormal readings: none
+
+------------------------------------------------------------
+SUMMARY
+------------------------------------------------------------
+Overall average heart rate: 90.8 bpm
+Most frequent genre: rock
+Worst session (most abnormal readings): session_001
+
+Heart rate trend (oldest to newest):
+	2024-03-10: 90.8 bpm
+============================================================
